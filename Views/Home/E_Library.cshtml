@@ -1,0 +1,170 @@
+﻿@model Village_Information_System.Models.Smart_Village_Servies
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    // Layout = "_Home";
+    Layout = null;
+}
+<link href="~/css/services.css" rel="stylesheet" />
+
+<!-- Service Hero -->
+<section class="service-hero" style="background-image: url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');">
+    <div class="service-hero-content animate-fade-in-up">
+        <h1>Digital E-Library</h1>
+        <div class="hindi-sub">ई-लाइब्रेरी - ज्ञान का प्रकाश, हर घर तक</div>
+        <p>Providing our students and youth with 24x7 access to world-class educational resources, e-books, competitive exam preparation portals, and high-speed internet zones.</p>
+    </div>
+</section>
+
+<!-- Main Content Section -->
+<section class="service-section bg-alt">
+    <div class="container">
+            
+        <div class="split-layout">
+            <!-- Left: Extensive Content -->
+            <div class="main-content long-content animate-slide-in-left">
+                <h2>Empowering Youth Through Education</h2>
+                <p>Education is the most powerful tool for community development. Our state-of-the-art E-Library bridges the digital divide that historically separated rural youth from urban opportunities. We provide thousands of digital books, academic journals, and interactive learning modules covering subjects from basic literacy to advanced computer science.</p>
+                    
+                <p class="hindi-text" style="color: #666; font-size: 1.1rem; margin-bottom: 20px;">शिक्षा सामुदायिक विकास का सबसे शक्तिशाली उपकरण है। हमारी आधुनिक ई-लाइब्रेरी उस डिजिटल खाई को पाटती है जिसने ऐतिहासिक रूप से ग्रामीण युवाओं को शहरी अवसरों से अलग रखा है।</p>
+
+                <div class="content-image-wrapper">
+                    <img src="~/IMG/E-Library.jpg" alt="Students using computers in library">
+                </div>
+
+                <h3>Competitive Exam Preparation Hub</h3>
+                <p>Preparing for government exams (UPSC, SSC, Banking, Railways) requires extensive resources. We have partnered with leading EdTech platforms to provide free premium subscriptions to our village youth. Weekly online mock tests are conducted in our computer lab to simulate real exam environments.</p>
+
+                <h3>Digital Literacy for All</h3>
+                <p>The facility is not just for students. We run evening batches for adults focusing on basic digital literacy: how to use smartphones securely, online banking, accessing government portals, and digital farming tools. Knowledge is not restricted by age in our village.</p>
+
+                <div class="feature-grid">
+                    <div class="feature-card-detailed">
+                        <i class="fas fa-wifi"></i>
+                        <h3>Free High-Speed Wi-Fi</h3>
+                        <p>A dedicated 500Mbps optical fiber connection ensuring no buffering during live classes.</p>
+                    </div>
+                    <div class="feature-card-detailed">
+                        <i class="fas fa-desktop"></i>
+                        <h3>Modern Computer Lab</h3>
+                        <p>50 modern desktop computers equipped with essential software for programming and designing.</p>
+                    </div>
+                </div>
+
+                <h3>Reading Room & Study Zone</h3>
+                <p>For those who prefer physical books or bringing their own materials, a silent, air-conditioned reading room is available 24x7. It features ergonomic seating and solar-powered uninterrupted lighting, ensuring exams preparations are never halted by power cuts.</p>
+
+            </div>
+
+            <!-- Right: Digital Board & Form -->
+            <div class="side-widget animate-slide-in-right">
+                    
+                <!-- Digital Notice Board -->
+                <div class="service-notice">
+                    <div class="service-notice-header">
+                        <i class="fas fa-chalkboard"></i>
+                        <h3>Library Notice Board</h3>
+                    </div>
+                    <div class="service-notice-body">
+                        <marquee direction="up" scrollamount="2" onmouseover="this.stop();" onmouseout="this.start();" style="height: 100%;">
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">Just Added</span>
+                                <strong>New Resources:</strong> 500 new e-books added for NCERT classes 6th to 12th.
+                            </div>
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">This Sunday</span>
+                                <strong>Mock Test:</strong> SSC CGL Grand Mock Test at 10:00 AM in Lab A.
+                            </div>
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">Next Week</span>
+                                <strong>Workshop:</strong> "Basics of Web Design" 3-day boot camp. Registration open.
+                            </div>
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">Alert</span>
+                                <strong>Maintenance:</strong> Wi-Fi in the outdoor study zone will be down for 2 hours on Friday night.
+                            </div>
+                        </marquee>
+                    </div>
+                </div>
+
+                <!-- Registration Form -->
+                <div class="service-form-wrapper" style="margin-top: 30px;">
+                    <h3 style="margin-bottom: 20px;">Library Membership Form</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 20px; color: #666;">Get your unique E-Library Access Card for labs and Wi-Fi.</p>
+                    <form class="service-form" method="post" asp-action="E_Library">
+                        <input type="text" value="E_Library" asp-for="all_Servies" hidden />
+                        <div class="form-group">
+                            <label>Student / Resident Name</label>
+                            <input type="text" placeholder="Enter full name" asp-for="Name_Public" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Aadhar / Identity Number</label>
+                            <input type="text" placeholder="Enter ID number" asp-for="Mobile_Public" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Educational Purpose</label>
+                            <select required asp-for="Public_Servies">
+                                <option value="" disabled selected>Select category</option>
+                                <option value="school">School Student (Up to 12th)</option>
+                                <option value="college">College Degree</option>
+                                <option value="competitive">Competitive Exams prep</option>
+                                <option value="adult">Adult Literacy / Skill</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message / Book Request</label>
+                            <textarea rows="3" placeholder="Tell us if you need any specific book or course..." asp-for="Public_msg"></textarea>
+                        </div>
+                        <button type="submit" class="service-btn">Request Membership</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Stats Banner -->
+<div class="info-stats-banner" style="margin-top: 0;">
+    <div class="info-stat-item">
+        <i class="fas fa-book-reader"></i>
+        <h3>5,000+</h3>
+        <p>E-Books Available</p>
+    </div>
+    <div class="info-stat-item">
+        <i class="fas fa-laptop"></i>
+        <h3>50</h3>
+        <p>Workstations</p>
+    </div>
+    <div class="info-stat-item">
+        <i class="fas fa-user-graduate"></i>
+        <h3>120+</h3>
+        <p>Govt. Job Selections</p>
+    </div>
+</div>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+        @if (TempData["alert"] != null)
+        {
+            <script>
+                var alertType = '@TempData["alert"]';
+
+                if (alertType === "exists") {
+                Swal.fire({
+                icon: 'warning',
+                title: 'Already Exists',
+                text: 'Ye mobile number pehle se registered hai'
+                });
+                }
+
+                if (alertType === "success") {
+                Swal.fire({
+                icon: 'success',
+                title: 'Saved',
+                text: 'Data successfully save ho gaya'
+                });
+                }
+            </script>
+        }

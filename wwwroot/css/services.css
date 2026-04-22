@@ -1,0 +1,438 @@
+/* Services Pages Unified CSS */
+
+/* Base Variables for Services */
+:root {
+    --farm-primary: #2d6a4f;
+    --farm-light: #d8f3dc;
+    --farm-accent: #1b4332;
+
+    --lib-primary: #1e3a8a;
+    --lib-light: #dbeafe;
+    --lib-accent: #1e40af;
+
+    --health-primary: #dc2626;
+    --health-light: #fee2e2;
+    --health-accent: #991b1b;
+
+    --energy-primary: #ca8a04;
+    --energy-light: #fef08a;
+    --energy-accent: #854d0e;
+
+    --text-dark: #333;
+    --text-light: #666;
+    --bg-light: #f3f4f6;
+    --white: #ffffff;
+}
+
+/* Service Hero Section */
+.service-hero {
+    padding: 100px 20px 60px;
+    text-align: center;
+    color: var(--white);
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.service-hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+.service-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.service-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+.service-hero .hindi-sub {
+    font-size: 1.8rem;
+    color: #e2e8f0;
+    margin-bottom: 20px;
+}
+.service-hero p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #f8fafc;
+}
+
+/* Common Section Layout */
+.service-section {
+    padding: 10px 0;
+    background: var(--white);
+    margin:0 auto ;
+    }
+.service-section.bg-alt {
+    background: var(--bg-light);
+}
+.service-section .container {
+    max-width: 1100px; /* Align with global header container */
+    margin: 0 auto;
+}
+
+/* Content & Board Split */
+.split-layout {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 40px;
+}
+.main-content {
+    flex: 1 1 60%;
+    min-width: 600px;
+    width: 100%;
+}
+.side-widget {
+    flex: 1 1 350px;
+    min-width: 450px;
+    width: 100%;
+}
+
+/* Feature Cards Grid */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+}
+.feature-card-detailed {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 4px solid var(--text-dark);
+}
+.feature-card-detailed:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.feature-card-detailed i {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+.feature-card-detailed h3 {
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+/* Thematic Coloring */
+.theme-farm .feature-card-detailed { border-color: var(--farm-primary); }
+.theme-farm .feature-card-detailed i { color: var(--farm-primary); }
+.theme-farm .service-btn { background: var(--farm-primary); color: white; }
+
+.theme-lib .feature-card-detailed { border-color: var(--lib-primary); }
+.theme-lib .feature-card-detailed i { color: var(--lib-primary); }
+.theme-lib .service-btn { background: var(--lib-primary); color: white; }
+
+.theme-health .feature-card-detailed { border-color: var(--health-primary); }
+.theme-health .feature-card-detailed i { color: var(--health-primary); }
+.theme-health .service-btn { background: var(--health-primary); color: white; }
+
+.theme-energy .feature-card-detailed { border-color: var(--energy-primary); }
+.theme-energy .feature-card-detailed i { color: var(--energy-primary); }
+.theme-energy .service-btn { background: var(--energy-primary); color: white; }
+
+
+/* Form Styling */
+.service-form-wrapper {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+.service-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: var(--text-dark);
+}
+.form-group input, .form-group select, .form-group textarea {
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #333;
+    box-shadow: 0 0 0 3px rgba(0,0,0,0.1);
+}
+.service-btn {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+.service-btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+
+/* Form Theme States */
+.theme-farm .form-group input:focus { border-color: var(--farm-primary); box-shadow: 0 0 0 3px var(--farm-light); }
+.theme-lib .form-group input:focus { border-color: var(--lib-primary); box-shadow: 0 0 0 3px var(--lib-light); }
+.theme-health .form-group input:focus { border-color: var(--health-primary); box-shadow: 0 0 0 3px var(--health-light); }
+.theme-energy .form-group input:focus { border-color: var(--energy-primary); box-shadow: 0 0 0 3px var(--energy-light); }
+
+/* Custom Notice Board for Services */
+.service-notice {
+    background: var(--bg-light);
+    border-radius: 12px;
+    overflow: hidden;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid transparent;
+}
+.service-notice-header {
+    padding: 15px 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.service-notice-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+.service-notice-body {
+    flex: 1;
+    padding: 15px;
+    overflow: hidden;
+}
+.service-notice-item {
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 4px solid #333;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.service-notice-date {
+    font-size: 0.85rem;
+    color: #666;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Notice Board Themes */
+.theme-farm .service-notice { border-color: var(--farm-primary); }
+.theme-farm .service-notice-header { background: var(--farm-primary); }
+.theme-farm .service-notice-item { border-left-color: var(--farm-primary); }
+
+.theme-lib .service-notice { border-color: var(--lib-primary); }
+.theme-lib .service-notice-header { background: var(--lib-primary); }
+.theme-lib .service-notice-item { border-left-color: var(--lib-primary); }
+
+.theme-health .service-notice { border-color: var(--health-primary); }
+.theme-health .service-notice-header { background: var(--health-primary); }
+.theme-health .service-notice-item { border-left-color: var(--health-primary); }
+
+.theme-energy .service-notice { border-color: var(--energy-primary); }
+.theme-energy .service-notice-header { background: var(--energy-primary); }
+.theme-energy .service-notice-item { border-left-color: var(--energy-primary); }
+
+
+/* Animations */
+.animate-slide-in-left {
+    animation: slideInLeft 0.8s ease forwards;
+    opacity: 0;
+}
+.animate-slide-in-right {
+    animation: slideInRight 0.8s ease forwards;
+    opacity: 0;
+}
+.animate-fade-in-up {
+    animation: fadeInUp 0.8s ease forwards;
+    opacity: 0;
+}
+
+@keyframes slideInLeft {
+    from { opacity: 0; transform: translateX(-50px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideInRight {
+    from { opacity: 0; transform: translateX(50px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulseGlow {
+    0% { box-shadow: 0 0 0 0 rgba(0,0,0,0.2); }
+    70% { box-shadow: 0 0 0 10px rgba(0,0,0,0); }
+    100% { box-shadow: 0 0 0 0 rgba(0,0,0,0); }
+}
+
+/* Specific pulse for health/energy */
+.theme-health .service-btn { animation: pulseGlow 2s infinite; }
+.theme-energy .service-btn { animation: pulseGlow 2s infinite; }
+.theme-health .service-btn:hover { animation: none; transform: translateY(-2px); }
+
+/* Infographic Section */
+.info-stats-banner {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background: #111;
+    color: white;
+    padding: 60px 20px;
+    margin-top: 40px;
+    border-radius: 16px;
+}
+.info-stat-item {
+    text-align: center;
+    margin: 20px;
+}
+.info-stat-item i {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+.info-stat-item h3 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+.theme-farm .info-stat-item i, .theme-farm .info-stat-item h3 { color: var(--farm-light); }
+.theme-lib .info-stat-item i, .theme-lib .info-stat-item h3 { color: var(--lib-light); }
+.theme-health .info-stat-item i, .theme-health .info-stat-item h3 { color: var(--health-light); }
+.theme-energy .info-stat-item i, .theme-energy .info-stat-item h3 { color: var(--energy-light); }
+
+
+/* Extensive Content Paragraphs */
+.long-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    color: #444;
+}
+.long-content h2, .long-content h3 {
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+/* Image blocks */
+.content-image-wrapper {
+    width: 100%;
+    max-height: 400px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin: 30px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.content-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+.content-image-wrapper:hover img {
+    transform: scale(1.05);
+}
+
+/* Responsive - Mobile and Tablet View */
+@media (max-width: 991px) {
+    .service-hero {
+        padding: 80px 15px 40px;
+    }
+    .service-hero h1 {
+        font-size: 2.2rem;
+    }
+    .service-hero .hindi-sub {
+        font-size: 1.2rem;
+    }
+    .service-section {
+        padding: 40px 15px; /* Better padding on mobile */
+    }
+    .split-layout {
+        flex-direction: column;
+        align-items: center; /* Center the layout vertically */
+        gap: 30px;
+    }
+    .side-widget {
+        order: 2; /* Ensure forms and notice board go below content on mobile */
+        width: 100%;
+        min-width: 100%;
+    }
+    .main-content {
+        order: 1;
+        width: 100%;
+        min-width: 100%; /* Overwrite the 800px default for tab/mobile */
+    }
+    .feature-grid {
+        grid-template-columns: 1fr; /* Single column for feature cards on mobile */
+        gap: 20px;
+        margin: 20px 0;
+    }
+    .info-stats-banner {
+        flex-direction: column;
+        padding: 30px 15px;
+        gap: 20px;
+    }
+    .info-stat-item {
+        margin: 10px 0;
+    }
+    .info-stat-item i {
+        font-size: 2.5rem;
+    }
+    .info-stat-item h3 {
+        font-size: 2rem;
+    }
+    .service-form-wrapper {
+        padding: 25px 20px;
+    }
+    .long-content p {
+        font-size: 1rem; /* Slightly smaller font for mobile readabality */
+    }
+}
+
+/* Responsive - Laptop / Desktop View (Sticky Widget) */
+@media (min-width: 992px) {
+    .service-section .container {
+        max-width: 98%; /* Full screen width for Laptop View */
+        padding: 0 30px;
+    }
+    .service-hero {
+        padding: 120px 20px 80px;
+    }
+    .service-hero h1 {
+        font-size: 4rem;
+    }
+    .split-layout {
+        gap: 50px;
+        flex-wrap: nowrap;
+    }
+    .main-content {
+        flex: 1; /* Take all remaining space */
+        width: auto;
+    }
+    .side-widget {
+        flex: 0 0 380px; /* Exact fixed width for sidebar */
+        width: 380px;
+        position: sticky; /* Make widget stick on scroll for laptop view */
+        top: 100px;
+        align-self: flex-start;
+    }
+}

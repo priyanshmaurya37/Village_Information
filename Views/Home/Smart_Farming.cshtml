@@ -1,0 +1,171 @@
+﻿@model Village_Information_System.Models.Smart_Village_Servies
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    // Layout = "_Home";
+    Layout = null;
+}
+
+<link href="~/css/services.css" rel="stylesheet" />
+<!-- Service Hero -->
+<section class="service-hero" style="background-image: url('https://images.unsplash.com/photo-1625246333195-78d9c38ad449?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');">
+    <div class="service-hero-content animate-fade-in-up">
+        <h1>Smart Farming Initiative</h1>
+        <div class="hindi-sub">स्मार्ट खेती - आधुनिक कृषि की ओर कदम</div>
+        <p>Empowering our farmers with modern technology, precision agriculture, and AI-driven insights to maximize yield and ensure sustainable practices.</p>
+    </div>
+</section>
+
+<!-- Main Content Section -->
+<section class="service-section">
+    <div class="container">
+            
+        <div class="split-layout">
+            <!-- Left: Extensive Content -->
+            <div class="main-content long-content animate-slide-in-left">
+                <h2>The Future of Agriculture</h2>
+                <p>Agriculture has always been the backbone of our village. With the "Smart Farming" initiative, we are bringing the power of the internet and modern scientific techniques directly to the fields. The integration of technology in agriculture—often referred to as 'AgriTech'—is transforming how we cultivate, harvest, and sell our crops.</p>
+                    
+                <p class="hindi-text" style="color: #666; font-size: 1.1rem; margin-bottom: 20px;">कृषि हमेशा से हमारे गांव की रीढ़ रही है। "स्मार्ट खेती" पहल के साथ, हम इंटरनेट और आधुनिक वैज्ञानिक तकनीकों की शक्ति को सीधे खेतों तक ला रहे हैं।</p>
+
+                <div class="content-image-wrapper">
+                    <img src="~/img/smart farming.jpg" alt="Farmer using drone">
+                    
+                </div>
+
+                <h3>AI-Based Crop Monitoring</h3>
+                <p>Understanding the exact needs of a crop is no longer a guessing game. Through satellite imaging and drone technology, our farmers receive real-time updates on crop health. Automated systems analyze leaf color, soil moisture levels, and temperature to predict potential pest attacks before they happen. This drastically reduces the reliance on harmful chemicals and protects our local ecosystem.</p>
+
+                <h3>Soil Testing & Precision Farming</h3>
+                <p>Every acre of land is unique. Before the sowing season begins, we conduct extensive soil testing using digital IoT sensors. These sensors detect exactly which nutrients (Nitrogen, Phosphorus, Potassium) are lacking. Based on this data, automated fertigation systems deliver the precise amount of fertilizer directly to the roots. This method not only saves money but prevents soil degradation.</p>
+
+                <div class="feature-grid">
+                    <div class="feature-card-detailed">
+                        <i class="fas fa-tint"></i>
+                        <h3>Drip Irrigation</h3>
+                        <p>Conserving every drop of water. Saving up to 60% of ground water compared to traditional methods.</p>
+                    </div>
+                    <div class="feature-card-detailed">
+                        <i class="fas fa-cloud-sun-rain"></i>
+                        <h3>Weather Stations</h3>
+                        <p>Local micro-weather stations provide hyper-local forecasts directly to farmers' mobile phones via SMS.</p>
+                    </div>
+                </div>
+
+                <h3>Modern Machinery Library</h3>
+                <p>Small-scale farmers often cannot afford heavy machinery. The Panchayat has established a "Custom Hiring Centre" where smart tractors, laser land levelers, and automated seed drills are available on a rental basis at heavily subsidized rates. This fosters a community-sharing model, reducing the overall cost of farming.</p>
+                <p class="hindi-text" style="color: #666; font-size: 1.1rem; margin-bottom: 20px;">पंचायत ने एक 'कस्टम हायरिंग सेंटर' स्थापित किया है जहां स्मार्ट ट्रैक्टर और मशीनरी किराए पर उपलब्ध हैं।</p>
+
+            </div>
+
+            <!-- Right: Digital Board & Form -->
+            <div class="side-widget animate-slide-in-right">
+                    
+                <!-- Digital Notice Board -->
+                <div class="service-notice">
+                    <div class="service-notice-header">
+                        <i class="fas fa-broadcast-tower"></i>
+                        <h3>Kisan Notice Board</h3>
+                    </div>
+                    <div class="service-notice-body">
+                        <marquee direction="up" scrollamount="2" onmouseover="this.stop();" onmouseout="this.start();" style="height: 100%;">
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">Today</span>
+                                <strong>Weather Alert:</strong> Light rain expected tonight. Do not irrigate wheat crops.
+                            </div>
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">Tomorrow, 10 AM</span>
+                                <strong>Mandi Update:</strong> Soybean MSP increased by ₹300 per quintal.
+                            </div>
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">Next Monday</span>
+                                <strong>Training:</strong> Drone operation training at Panchayat Sabha Hall.
+                            </div>
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">Ongoing</span>
+                                <strong>Subsidies:</strong> Applications open for solar water pumps. Apply below.
+                            </div>
+                        </marquee>
+                    </div>
+                </div>
+
+                <!-- Registration Form -->
+                <div class="service-form-wrapper" style="margin-top: 30px;">
+                    <h3 style="margin-bottom: 20px;">Farmer Registration / Inquiry</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 20px; color: #666;">Register to receive SMS weather alerts, machinery rentals, and subsidy info.</p>
+                    <form class="service-form" method="post" asp-action="Smart_Forming">
+                        <input type="text" value="Smart_Farming" hidden asp-for="all_Servies" />
+                        <div class="form-group">
+                            <label>Full Name (पूरा नाम)</label>
+                            <input type="text" placeholder="Enter name" asp-for="Name_Public" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Mobile Number (मोबाइल नंबर)</label>
+                            <input type="tel" placeholder="Enter 10-digit number" asp-for="Mobile_Public" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Land Ownership (जमीन)</label>
+                            <select required asp-for="Public_Servies">
+                                <option value="" disabled selected>Select land size</option>
+                                <option value="less_2">Less than 2 Acres</option>
+                                <option value="2_to_5">2 to 5 Acres</option>
+                                <option value="more_5">More than 5 Acres</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Inquiry/Requirement (आवश्यकता)</label>
+                            <textarea rows="3" placeholder="E.g., Need tractor on rent, soil testing request..." asp-for="Public_msg"></textarea>
+                        </div>
+                        <button type="submit" class="service-btn">Register & Submit Form</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Stats Banner -->
+<div class="info-stats-banner">
+    <div class="info-stat-item">
+        <i class="fas fa-seedling"></i>
+        <h3>40%</h3>
+        <p>Less Water Usage</p>
+    </div>
+    <div class="info-stat-item">
+        <i class="fas fa-arrow-up"></i>
+        <h3>35%</h3>
+        <p>Yield Increase</p>
+    </div>
+    <div class="info-stat-item">
+        <i class="fas fa-users"></i>
+        <h3>800+</h3>
+        <p>Registered Farmers</p>
+    </div>
+</div>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+        @if (TempData["alert"] != null)
+        {
+            <script>
+                var alertType = '@TempData["alert"]';
+
+                if (alertType === "exists") {
+                Swal.fire({
+                icon: 'warning',
+                title: 'Already Exists',
+                text: 'Ye mobile number pehle se registered hai'
+                });
+                }
+
+                if (alertType === "success") {
+                Swal.fire({
+                icon: 'success',
+                title: 'Saved',
+                text: 'Data successfully save ho gaya'
+                });
+                }
+            </script>
+        }

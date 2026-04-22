@@ -1,0 +1,153 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+}
+
+/* BODY */
+body {
+    background: #f4f7f6;
+}
+
+/* SIDEBAR */
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    width: 260px;
+    background: linear-gradient(180deg, #0f9b4f, #067a3a);
+    color: #fff;
+    transition: width 0.3s ease-in-out;
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+}
+
+    /* COLLAPSED SIDEBAR */
+    .sidebar.collapsed {
+        width: 80px;
+    }
+
+/* SIDEBAR HEADER */
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+    .sidebar-header h3 {
+        font-size: 20px;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+
+    .sidebar-header a {
+        color: #fff;
+        text-decoration: none;
+    }
+
+.menu {
+    cursor: pointer;
+    font-size: 22px;
+    transition: transform 0.3s;
+}
+
+    .menu:hover {
+        transform: rotate(90deg);
+    }
+
+
+/* SIDEBAR MENU */
+.sidebar-menu {
+    list-style: none;
+    padding: 10px 0;
+}
+
+    .sidebar-menu li {
+        margin: 5px 10px;
+    }
+
+    .sidebar-menu a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 15px;
+        color: #eafff2;
+        text-decoration: none;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        font-size: 15px;
+    }
+
+        .sidebar-menu a i {
+            min-width: 22px;
+            font-size: 17px;
+        }
+
+        /* HOVER + ACTIVE */
+        .sidebar-menu li.active a,
+        .sidebar-menu a:hover {
+            background: rgba(255, 255, 255, 0.18);
+            color: #ffffff;
+            transform: translateX(5px);
+        }
+
+/* COLLAPSED TEXT HIDE */
+.sidebar.collapsed .sidebar-menu a span,
+.sidebar.collapsed h3 {
+    display: none;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    margin-left: 260px;
+    padding: 25px;
+    transition: margin-left 0.3s ease-in-out;
+    min-height: 100vh;
+}
+
+    /* EXPANDED MAIN */
+    .main-content.expanded {
+        margin-left: 80px;
+    }
+
+/* DASHBOARD CARDS (agar use karo) */
+.card {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    animation: fadeInUp 0.5s ease;
+}
+
+    .card h5 {
+        color: #0f9b4f;
+        font-weight: 600;
+    }
+
+/* ANIMATION */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 220px;
+    }
+
+    .main-content {
+        margin-left: 220px;
+    }
+}

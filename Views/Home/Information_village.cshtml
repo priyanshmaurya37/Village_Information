@@ -1,0 +1,210 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = null;
+}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Village Development Model</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f8f9fa;
+        }
+
+        /* Section Heading */
+        .section-heading {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+            .section-heading h1 {
+                font-size: 42px;
+                font-weight: 700;
+            }
+
+        .divider {
+            width: 120px;
+            height: 4px;
+            background: linear-gradient(90deg,#28a745,#0d6efd);
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        /* Card Styling */
+        .smart-card {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: 0.4s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+            .smart-card:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            }
+
+        /* Gradient Themes */
+        .green-gradient {
+            background: linear-gradient(135deg,#11998e,#38ef7d);
+            color: white;
+        }
+
+        .blue-gradient {
+            background: linear-gradient(135deg,#396afc,#2948ff);
+            color: white;
+        }
+
+        .red-gradient {
+            background: linear-gradient(135deg,#ff416c,#ff4b2b);
+            color: white;
+        }
+
+        .yellow-gradient {
+            background: linear-gradient(135deg,#f7971e,#ffd200);
+            color: black;
+        }
+
+        /* Buttons */
+        .btn-custom {
+            border-radius: 30px;
+            padding: 10px 25px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+            .btn-custom:hover {
+                transform: scale(1.1);
+            }
+      
+    </style>
+</head>
+<body>
+
+    <!-- SECTION HEADING -->
+    <section class="section-heading">
+        <h1>🌟 Our Smart Village Development Model</h1>
+        <h4>हमारा स्मार्ट गांव विकास मॉडल</h4>
+        <div class="divider"></div>
+        <p class="mt-3">
+            Our village is transforming into a modern smart village by integrating technology, sustainability, healthcare, and digital education to improve the quality of life for every resident.
+        </p>
+        <p>
+            हमारा गांव आधुनिक तकनीक, स्वास्थ्य सेवाओं, डिजिटल शिक्षा और हरित ऊर्जा के माध्यम से एक स्मार्ट गांव में विकसित हो रहा है।
+        </p>
+    </section>
+
+    <div class="container pb-5">
+
+        <!-- 1️⃣ Smart Farming -->
+        <div class="card smart-card green-gradient mb-5">
+            <div class="card-body p-5">
+                <h2>🟢 Smart Farming (स्मार्ट खेती)</h2>
+                <p>
+                    Using AI-based crop monitoring, soil testing sensors, weather prediction systems, drip irrigation, and smart machinery to increase crop yield and reduce costs.
+                </p>
+                <p>
+                    एआई आधारित फसल निगरानी, मिट्टी जांच सेंसर, मौसम पूर्वानुमान प्रणाली और ड्रिप सिंचाई के माध्यम से बेहतर उत्पादन।
+                </p>
+
+                <div class="row text-center my-4">
+                    <div class="col">
+                        <i class="fas fa-seedling fa-2x float"></i>
+                        <p>30% Increase Yield</p>
+                    </div>
+                    <div class="col">
+                        <i class="fas fa-tractor fa-2x float"></i>
+                        <p>Smart Machinery</p>
+                    </div>
+                    <div class="col">
+                        <i class="fas fa-microchip fa-2x float"></i>
+                        <p>AI Monitoring</p>
+                    </div>
+                </div>
+
+                <a asp-action="Smart_Farming" class="btn btn-light btn-custom">Learn More</a>
+            </div>
+        </div>
+
+        <!-- 2️⃣ E-Library -->
+        <div class="card smart-card blue-gradient mb-5">
+            <div class="card-body p-5">
+                <h2>📚 E-Library (ई-लाइब्रेरी)</h2>
+                <p>
+                    24x7 digital library access, online competitive exam preparation, free Wi-Fi study zone, computer lab, and skill development courses for youth.
+                </p>
+                <p>
+                    24x7 डिजिटल लाइब्रेरी, प्रतियोगी परीक्षा सामग्री, मुफ्त वाई-फाई अध्ययन क्षेत्र और कौशल विकास पाठ्यक्रम।
+                </p>
+
+                <div class="counter text-center my-3">1000+ Digital Books</div>
+
+                <a asp-action="E_Library" class="btn btn-light btn-custom">Download Resources</a>
+            </div>
+        </div>
+
+        <!-- 3️⃣ Health Services -->
+        <div class="card smart-card red-gradient mb-5">
+            <div class="card-body p-5">
+                <h2>❤️ 24x7 Health Services (24x7 स्वास्थ्य सेवाएं)</h2>
+                <p>
+                    Emergency ambulance, telemedicine services, online doctor consultation, digital health records, and 24-hour pharmacy support.
+                </p>
+                <p>
+                    आपातकालीन एम्बुलेंस, टेलीमेडिसिन सेवा, ऑनलाइन डॉक्टर परामर्श और 24 घंटे मेडिकल सुविधा।
+                </p>
+
+                <div class="emergency-box text-center my-3">
+                    🚑 Emergency Helpline: 108
+                </div>
+
+                <div class="text-center">
+                    <i class="fas fa-ambulance fa-3x pulse"></i>
+                    <p class="mt-2">95% Vaccination Coverage</p>
+                </div>
+
+                <a asp-action="Health" class="btn btn-light btn-custom mt-3">Book Appointment</a>
+            </div>
+        </div>
+
+        <!-- 4️⃣ Green Energy -->
+        <div class="card smart-card yellow-gradient eco-bg mb-5">
+            <div class="card-body p-5">
+                <h2>🌞 Green Energy (हरित ऊर्जा)</h2>
+                <p>
+                    Solar-powered street lights, renewable energy systems, water conservation projects, and eco-friendly development programs.
+                </p>
+                <p>
+                    सौर ऊर्जा आधारित स्ट्रीट लाइट, जल संरक्षण परियोजनाएं और पर्यावरण संरक्षण अभियान।
+                </p>
+
+                <div class="text-center my-3">
+                    <i class="fas fa-solar-panel fa-3x float"></i>
+                    <p class="mt-2">Energy Saving: 40%</p>
+                </div>
+
+                <a asp-action="Green_Energy" class="btn btn-dark btn-custom">Sustainability Report</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

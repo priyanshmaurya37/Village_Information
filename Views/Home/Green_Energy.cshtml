@@ -1,0 +1,170 @@
+﻿@model Village_Information_System.Models.Smart_Village_Servies
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    // Layout = "_Home";
+    Layout = null;
+}
+<link href="~/css/services.css" rel="stylesheet" />
+<!-- Service Hero -->
+<section class="service-hero" style="background-image: url('https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');">
+    <div class="service-hero-content animate-fade-in-up">
+        <h1>Green Energy Initiative</h1>
+        <div class="hindi-sub">हरित ऊर्जा - स्वच्छ पर्यावरण, उज्ज्वल भविष्य</div>
+        <p>Committed to a Net-Zero future. Harnessing the power of the sun and wind to bring sustainable, uninterrupted, and eco-friendly energy to every home.</p>
+    </div>
+</section>
+
+<!-- Main Content Section -->
+<section class="service-section bg-alt">
+    <div class="container">
+            
+        <div class="split-layout">
+            <!-- Left: Extensive Content -->
+            <div class="main-content long-content animate-slide-in-left">
+                <h2>Towards a Net-Zero Village</h2>
+                <p>Climate change is a reality, and rural areas are often the hardest hit by changing weather patterns. By embracing "Green Energy", our village is not just securing its own power needs but contributing to a healthier planet. We are transitioning from fossil fuels to 100% renewable energy sources.</p>
+                    
+                <p class="hindi-text" style="color: #666; font-size: 1.1rem; margin-bottom: 20px;">जलवायु परिवर्तन एक वास्तविकता है। "हरित ऊर्जा" को अपनाकर, हमारा गांव न केवल अपनी ऊर्जा जरूरतों को सुरक्षित कर रहा है बल्कि एक स्वस्थ ग्रह में योगदान दे रहा है।</p>
+
+                <div class="content-image-wrapper">
+                    <img src="~/IMG/Green Energy.jpg" alt="Solar panels in a field">
+                </div>
+
+                <h3>Solar Empowerment</h3>
+                <p>Under the PM-KUSUM scheme and local Panchayat subsidies, over 60% of our village rooftops now host solar panels. We have completely solarized our street lights, panchayat office, and primary school. This ensures that essential services are never interrupted, even during grid failures.</p>
+
+                <h3>Community Biogas Plants</h3>
+                <p>Agricultural waste and cattle dung are no longer burned or discarded. We have established large-scale community biogas plants. These plants convert organic waste into clean cooking gas (piped directly to nearby households) and nutrient-rich organic slurry used as fertilizer in our smart farming initiative.</p>
+
+                <div class="feature-grid">
+                    <div class="feature-card-detailed">
+                        <i class="fas fa-water"></i>
+                        <h3>Rainwater Harvesting</h3>
+                        <p>Mandatory harvesting structures in all public buildings, recharging our local aquifers annually.</p>
+                    </div>
+                    <div class="feature-card-detailed">
+                        <i class="fas fa-charging-station"></i>
+                        <h3>EV Charging Point</h3>
+                        <p>A solar-powered electric vehicle charging station available at the village entrance.</p>
+                    </div>
+                </div>
+
+                <h3>Eco-Volunteer Program</h3>
+                <p>A sustainable model requires active participation. Our local "Eco-Warriors" group conducts regular plastic collection drives, plants native trees, and educates villagers on waste segregation. They are the true defenders of our village's environment, ensuring our streams remain clean and our air remains fresh.</p>
+                <p class="hindi-text" style="color: #666; font-size: 1.1rem; margin-bottom: 20px;">हमारा स्थानीय "ईको-वॉरियर्स" समूह नियमित रूप से प्लास्टिक संग्रह अभियान चलाता है और पेड़ लगाता है।</p>
+
+            </div>
+
+            <!-- Right: Digital Board & Form -->
+            <div class="side-widget animate-slide-in-right">
+                    
+                <!-- Digital Notice Board -->
+                <div class="service-notice">
+                    <div class="service-notice-header">
+                        <i class="fas fa-leaf"></i>
+                        <h3>Sustainability Board</h3>
+                    </div>
+                    <div class="service-notice-body">
+                        <marquee direction="up" scrollamount="2" onmouseover="this.stop();" onmouseout="this.start();" style="height: 100%;">
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">This Sunday, 7 AM</span>
+                                <strong>Plantation Drive:</strong> 500 Saplings to be planted around the village lake. Join us!
+                            </div>
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">Notice</span>
+                                <strong>Subsidy Update:</strong> 70% Subsidy available for 3KW rooftop solar setup. Apply now.
+                            </div>
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">Achievement</span>
+                                <strong>Target Hit:</strong> We generated 15,000 units of solar power last month!
+                            </div>
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">Reminder</span>
+                                <strong>Waste Segregation:</strong> Green bin for wet waste, Blue for dry waste. Garbage van timing changed.
+                            </div>
+                        </marquee>
+                    </div>
+                </div>
+
+                <!-- Registration Form -->
+                <div class="service-form-wrapper" style="margin-top: 30px;">
+                    <h3 style="margin-bottom: 20px;">Join the Green Movement</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 20px; color: #666;">Apply for solar subsidies or volunteer for eco-drives.</p>
+                    <form class="service-form" method="post" asp-action="Green_Energy">
+                        <input type="text" value="Green_Energy" asp-for="all_Servies" hidden />
+                        <div class="form-group">
+                            <label>Name (नाम)</label>
+                            <input type="text" placeholder="Enter full name" asp-for="Name_Public" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Contact Number (संपर्क)</label>
+                            <input type="tel" placeholder="Mobile Number" asp-for="Mobile_Public" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Interest Area (रुचि का क्षेत्र)</label>
+                            <select required asp-for="Public_Servies">
+                                <option value="" disabled selected>Select category</option>
+                                <option value="solar">Rooftop Solar Installation</option>
+                                <option value="biogas">Biogas Connection</option>
+                                <option value="volunteer">Become an Eco-Volunteer</option>
+                                <option value="other">Other Proposal</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>House/Ward Detail (पता)</label>
+                            <textarea rows="2" placeholder="Enter complete address..." asp-for="Public_msg"></textarea>
+                        </div>
+                        <button type="submit" class="service-btn">Submit Application</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Stats Banner -->
+<div class="info-stats-banner" style="margin-top: 0;">
+    <div class="info-stat-item">
+        <i class="fas fa-solar-panel"></i>
+        <h3>450 KW</h3>
+        <p>Total Solar Capacity</p>
+    </div>
+    <div class="info-stat-item">
+        <i class="fas fa-tree"></i>
+        <h3>12,000+</h3>
+        <p>Trees Planted</p>
+    </div>
+    <div class="info-stat-item">
+        <i class="fas fa-recycle"></i>
+        <h3>95%</h3>
+        <p>Waste Managed</p>
+    </div>
+</div>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+        @if (TempData["alert"] != null)
+        {
+            <script>
+                var alertType = '@TempData["alert"]';
+
+                if (alertType === "exists") {
+                Swal.fire({
+                icon: 'warning',
+                title: 'Already Exists',
+                text: 'Ye mobile number pehle se registered hai'
+                });
+                }
+
+                if (alertType === "success") {
+                Swal.fire({
+                icon: 'success',
+                title: 'Saved',
+                text: 'Data successfully save ho gaya'
+                });
+                }
+            </script>
+        }

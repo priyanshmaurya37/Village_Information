@@ -1,0 +1,312 @@
+﻿@model Village_Information_System.Models.Smart_Group
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_DeskBoard";
+}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Required</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Color Palette */
+        .bg-green {
+            background-color: #e19141 !important;
+        }
+
+        .border-green {
+            border: 1px solid #e27413 !important;
+        }
+
+        .bg-blue {
+            background-color: #3c99d7 !important;
+        }
+
+        .border-blue {
+            border: 1px solid #2980b9 !important;
+        }
+
+        .bg-orange {
+            background-color: #e53935 !important;
+        }
+
+        .border-orange {
+            border: 1px solid #e53935 !important;
+        }
+
+        .bg-purple {
+            background-color: #62e86d !important;
+        }
+
+        .border-purple {
+            border: 1px solid #33ec0e !important;
+        }
+
+        /* Table Scroll & Logic */
+        .custom-scroll {
+            max-height: 350px;
+            /* Limits to ~5 rows */
+            overflow-y: auto;
+        }
+
+        .table-card {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            background: #fff;
+            transition: transform 0.3s ease;
+        }
+
+        .table-card:hover {
+            transform: scale(1.01);
+        }
+
+        /* Scrollbar Styling */
+        .custom-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: #ccc;
+            border-radius: 10px;
+        }
+
+        /* Animations */
+        .anim-fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 0.6s ease forwards;
+        }
+
+        @@keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* General Styling */
+        .dashboard-bg {
+            background: #f8f9fa;
+            min-height: 100vh;
+        }
+
+        .table thead th {
+            position: sticky;
+            top: 0;
+            background: #f1f1f1;
+            z-index: 5;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .badge {
+            font-weight: 500;
+            padding: 6px 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container-fluid py-4 dashboard-bg">
+        <h2 class="text-center mb-5 fw-bold text-dark">🌾 Smart Farming Admin Panel</h2>
+
+        <div class="row g-4">
+            <div class="col-xl-6 anim-fade-up">
+                <div class="card table-card border-green">
+                    <div class="card-header bg-green text-white d-flex justify-content-between align-items-center">
+                        <span><i class="fas fa-tractor fa-2x"></i> <span
+                                style="font-size: 20px; font-weight: 700;">Smart Farming</span></span>
+                        <button class="btn btn-sm btn-light"><i class="fas fa-file-excel text-success"></i></button>
+                    </div>
+                    <div class="table-responsive custom-scroll">
+                        <table class="table table-hover mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Farmer Info</th>
+                                    <th>Land</th>
+                                    <th>Message</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach(var item in Model.Smart_Village_Servies)
+                                    {
+                                        if (item.all_Servies =="Smart_Farming")
+                                        {
+                                            <tr>
+                                    <td>
+                                        <div class="fw-bold">@item.Name_Public</div>
+                                        <small class="text-muted"><i class="fas fa-phone"></i> @item.Mobile_Public</small>
+                                    </td>
+                                    <td><span class="badge bg-success">@item.Public_Servies</span></td>
+                                    <td class="text-truncate" style="max-width: 150px;">@item.Public_msg</td>
+                                    <td>
+                                        <div class="d-flex gap-2">
+                                            <button class="btn btn-sm btn-outline-primary"><i
+                                                    class="fas fa-user-check"></i></button>
+                                            <button class="btn btn-sm btn-outline-danger"><i
+                                                    class="fas fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                        }
+                                    }
+
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-6 anim-fade-up" style="animation-delay: 0.2s;">
+                <div class="card table-card border-blue">
+                    <div class="card-header bg-blue text-white d-flex justify-content-between align-items-center">
+                        <span><i class="fas fa-laptop-code fa-2x"></i> <span
+                                style="font-size: 20px; font-weight: 700;">E-Library</span></span>
+                        <button class="btn btn-sm btn-light"><i class="fas fa-file-excel text-primary"></i></button>
+                    </div>
+                    <div class="table-responsive custom-scroll">
+                        <table class="table table-hover mb-0 text-nowrap">
+                            <thead>
+                                <tr>
+                                    <th>Library Info</th>
+                                    <th>Public_Servies</th>
+                                    <th>Message</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach(var item in Model.Smart_Village_Servies)
+                                    {
+                                        if (item.all_Servies =="E_Library")
+                                        {
+                                            <tr>
+                                    <td>
+                                        <div class="fw-bold">@item.Name_Public</div>
+                                        <small class="text-muted"><i class="fas fa-phone"></i> @item.Mobile_Public</small>
+                                    </td>
+                                    <td><span class="badge bg-success">@item.Public_Servies</span></td>
+                                    <td class="text-truncate" style="max-width: 150px;">@item.Public_msg</td>
+                                    <td>
+                                        <div class="d-flex gap-2">
+                                            <button class="btn btn-sm btn-outline-primary"><i
+                                                    class="fas fa-user-check"></i></button>
+                                            <button class="btn btn-sm btn-outline-danger"><i
+                                                    class="fas fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                        }
+                                    }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-6 anim-fade-up" style="animation-delay: 0.4s;">
+                <div class="card table-card border-orange">
+                    <div class="card-header bg-orange text-white d-flex justify-content-between align-items-center">
+                        <span><i class="fas fa-medkit fa-2x"></i> <span style="font-size: 20px; font-weight: 700;">24x7
+                                Health</span></span>
+                        <button class="btn btn-sm btn-light"><i class="fas fa-file-excel text-warning"></i></button>
+                    </div>
+                    <div class="table-responsive custom-scroll">
+                        <table class="table table-hover mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Book Info</th>
+                                    <th>Service Required</th>
+                                    <th>Message</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach(var item in Model.Smart_Village_Servies)
+                                    {
+                                        if (item.all_Servies =="Health")
+                                        {
+                                            <tr>
+                                    <td>
+                                        <div class="fw-bold">@item.Name_Public</div>
+                                        <small class="text-muted"><i class="fas fa-phone"></i> @item.Mobile_Public</small>
+                                    </td>
+                                    <td><span class="badge bg-success">@item.Public_Servies</span></td>
+                                    <td class="text-truncate" style="max-width: 150px;">@item.Public_msg</td>
+                                    <td>
+                                        <div class="d-flex gap-2">
+                                            <button class="btn btn-sm btn-outline-primary"><i
+                                                    class="fas fa-user-check"></i></button>
+                                            <button class="btn btn-sm btn-outline-danger"><i
+                                                    class="fas fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                        }
+                                    }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-6 anim-fade-up" style="animation-delay: 0.6s;">
+                <div class="card table-card border-purple">
+                    <div class="card-header bg-purple text-white d-flex justify-content-between align-items-center">
+                        <span><i class="fas fa-solar-panel fa-2x"></i> <span
+                                style="font-size: 20px; font-weight: 700;">Green Energy</span></span> <button
+                            class="btn btn-sm btn-light"><i class="fas fa-file-excel text-secondary"></i></button>
+                    </div>
+                    <div class="table-responsive custom-scroll">
+                        <table class="table table-hover mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Green Energy Info</th>
+                                    <th>Interest Area</th>
+                                    <th>Message</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach(var item in Model.Smart_Village_Servies)
+                                    {
+                                        if (item.all_Servies =="Green_Energy")
+                                        {
+                                            <tr>
+                                    <td>
+                                        <div class="fw-bold">@item.Name_Public</div>
+                                        <small class="text-muted"><i class="fas fa-phone"></i> @item.Mobile_Public</small>
+                                    </td>
+                                    <td><span class="badge bg-success">@item.Public_Servies</span></td>
+                                    <td class="text-truncate" style="max-width: 150px;">@item.Public_msg</td>
+                                    <td>
+                                        <div class="d-flex gap-2">
+                                            <button class="btn btn-sm btn-outline-primary"><i
+                                                    class="fas fa-user-check"></i></button>
+                                            <button class="btn btn-sm btn-outline-danger"><i
+                                                    class="fas fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                        }
+                                    }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>

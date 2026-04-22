@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;700&display=swap"
+          rel="stylesheet">
+    <link href="~/css/style.css" rel="stylesheet" />
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        Government of India Inspired Digital Interface | डिजिटल भारत पहल - एक कदम विकास की ओर (Priyansh Maurya)
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fas fa-landmark fa-2x" style="color: var(--primary-color);"></i>
+                    <div class="logo-text">
+                        <h1>Saidanpur</h1>
+                        <span>Smart Digital Village</span>
+                    </div>
+                </div>
+                <!-- Menu Toggle -->
+                <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+                <ul class="nav-links">
+                    <li><a asp-action="Index">Home</a></li>
+                    <li><a asp-action="About">About</a></li>
+                    <li><a asp-action="Panchayat">Panchayat</a></li>
+                    <li><a asp-action="Agriculture">Agriculture</a></li>
+                    <li><a asp-action="Facilities">Facilities</a></li>
+                    <li><a asp-action="Gallery">Gallery</a></li>
+                    <li><a asp-action="FAQ">FAQ</a></li>
+                    <li><a asp-action="Contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div>
+        @RenderBody()
+    </div>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <h3>Saidanpur</h3>
+                    <p>A smart initiative to bring our village online. Join us in this journey of development.</p>
+                    <p class="hindi-text" style="color:azure">
+                        हमारे गांव को ऑनलाइन लाने की एक स्मार्ट पहल। विकास की इस यात्रा में हमारे साथ
+                        जुड़ें।
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a asp-action="About">About Us | हमारे बारे में</a></li>
+                        <li><a asp-action="Panchayat">Panchayat | पंचायत</a></li>
+                        <li><a asp-action="Gallery">Gallery | गैलरी</a></li>
+                        <li><a asp-action="Contact">Contact | संपर्क</a></li>
+                        <li><a asp-action="Index" asp-controller="Admin_Login">Admin Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Connect</h3>
+                    <div style="font-size: 1.5rem;">
+                        <a href="#" style="color:white; margin-right:15px;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="color:white; margin-right:15px;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="color:white; margin-right:15px;"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Saidanpur. Digital Village Initiative - MR. PRIYANSH MAURYA.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+                document.addEventListener('DOMContentLoaded', () => {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navLinks = document.querySelector('.nav-links');
+
+            if (menuToggle) {
+                menuToggle.addEventListener('click', () => {
+                    navLinks.classList.toggle('active');
+                });
+            }
+
+            // Active Link Highlighting
+            const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+            const links = document.querySelectorAll('.nav-links a');
+
+            links.forEach(link => {
+                if (link.getAttribute('href') === currentPage) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,134 @@
+﻿@model IEnumerable<Village_Information_System.Models.Complaints_note>
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_DeskBoard";
+}
+<style>
+    /* ===== Premium Green Theme ===== */
+
+    body {
+        background: #f4f9f4;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* Container Styling */
+    .table-container {
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0, 128, 0, 0.1);
+        border: 1px solid #d4edda;
+    }
+
+    /* Title Styling */
+    .form-title {
+        color: #0f5132;
+        font-weight: 700;
+        letter-spacing: 1px;
+        position: relative;
+    }
+
+        .form-title::after {
+            content: "";
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(to right, #198754, #20c997);
+            display: block;
+            margin: 10px auto 0;
+            border-radius: 5px;
+        }
+
+    /* Table Styling */
+    .custom-table {
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+        .custom-table thead {
+            background: linear-gradient(135deg, #198754, #157347);
+            color: #fff;
+        }
+
+            .custom-table thead th {
+                padding: 15px;
+                font-weight: 600;
+                text-transform: uppercase;
+                font-size: 14px;
+                border: none;
+            }
+
+        .custom-table tbody tr {
+            transition: all 0.3s ease;
+        }
+
+            .custom-table tbody tr:hover {
+                background-color: #e9f7ef;
+                transform: scale(1.01);
+            }
+
+        .custom-table tbody td {
+            padding: 15px;
+            vertical-align: middle;
+            border-top: 1px solid #e0f2e9;
+        }
+
+    /* Category Badge */
+    .badge-category {
+        background: linear-gradient(135deg, #20c997, #198754);
+        color: #fff;
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 500;
+    }
+
+    /* Status Styles */
+    .status-pending {
+        color: #ffc107;
+        font-weight: 600;
+    }
+
+    .status-resolved {
+        color: #198754;
+        font-weight: 600;
+    }
+
+
+</style>
+
+<div class="container mb-5">
+    <div class="table-container">
+        <h3 class="form-title mb-4 text-center">Submitted Village Complaints</h3>
+
+        <div class="table-responsive">
+            <table class="table custom-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Village</th>
+                        <th>Contact</th>
+                        <th>Category</th>
+                        <th>Complaint Details</th>
+                        @* <th>Status</th> *@
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.id</td>
+                            <td>@item.name</td>
+                            <td>@item.vill_name</td>
+                            <td>@item.mobile</td>
+                            <td>@item.complaint_category</td>
+                            <td>@item.complaint_details</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

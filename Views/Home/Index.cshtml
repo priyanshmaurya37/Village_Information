@@ -1,0 +1,382 @@
+﻿@model Village_Information_System.Models.Homegroup;
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_Home";
+}
+
+<!-- News Ticker -->
+<div class="news-ticker">
+    <div class="ticker-content">
+        <i class="fas fa-bullhorn"></i> Important Notice: Gram Sabha meeting scheduled for 15th Aug at Panchayat
+        Bhavan. (महत्वपूर्ण सूचना: 15 अगस्त को पंचायत भवन में ग्राम सभा की बैठक।) |
+        <i class="fas fa-tint"></i> Jal Jeevan Mission registration is open. (जल जीवन मिशन पंजीकरण खुला है।) |
+        <i class="fas fa-syringe"></i> Vaccination Camp on Sunday at PHC. (रविवार को पीएचसी में टीकाकरण शिविर।)
+    </div>
+</div>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content fade-in-up">
+        <h1>Welcome to Saidanpur</h1>
+        <h2>सैदनपुर में आपका स्वागत है – एक आदर्श गाँव</h2>
+        <div style="width: 100px; height: 4px; background: var(--accent-color); margin: 20px auto;"></div>
+        <p>
+            Experience the serenity of rural life blended with modern digital progress.
+            A self-sustainable community striving for excellence in education, agriculture, and hygiene.
+            <br>
+            <span class="hindi-text" style="color: #eee;">
+                आधुनिक डिजिटल प्रगति के साथ मिश्रित ग्रामीण जीवन की शांति का अनुभव करें।
+                शिक्षा, कृषि और स्वच्छता में उत्कृष्टता के लिए प्रयासरत एक आत्मनिर्भर समुदाय।
+            </span>
+        </p>
+        <div class="buttons">
+            <a asp-action="Complaints_Village" class="btn">Contact Complaints | शिकायतें करें</a>
+            <a asp-action="Contact" class="btn btn-outline">Contact Panchayat | संपर्क करें</a>
+        </div>
+    </div>
+</section>
+
+<!-- Sarpanch Message Section (New) -->
+<section class="section sarpanch-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Sarpanch's Message</h2>
+            <div class="hindi-sub">सरपंच का संदेश</div>
+        </div>
+        <div class="sarpanch-container">
+            <div class="sarpanch-img-wrapper">
+                <img src="~/img/priyansh maurya.png"
+                     alt="Sarpanch" class="sarpanch-img">
+                <h3 style="margin-top: 15px;">Mr. Priyansh Maurya</h3>
+                <p style="color: var(--primary-color);"><strong>Sarpanch (सरपंच)</strong></p>
+            </div>
+            <div class="sarpanch-text">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <p style="font-size: 1.1rem; font-style: italic;">
+                    "Our vision is to make Saidanpur model village in the state. We are committed to
+                    transparency, development, and the welfare of every villager. With your support, we will achieve
+                    100% literacy and total sanitation. Let us work together to build a strong, digital, and
+                    progressive community."
+                </p>
+                <p class="hindi-text" style="font-size: 1.1rem;">
+                    "हमारा दृष्टिकोण सैदनपुर को राज्य में एक आदर्श गाँव बनाना है। हम पारदर्शिता, विकास और
+                    प्रत्येक ग्रामीण के कल्याण के लिए प्रतिबद्ध हैं। आपके सहयोग से, हम 100% साक्षरता और पूर्ण
+                    स्वच्छता प्राप्त करेंगे। आइए हम एक मजबूत, डिजिटल और प्रगतिशील समुदाय बनाने के लिए मिलकर काम
+                    करें।"
+                </p>
+                <div style="margin-top: 20px;">
+                    <img src="~/img/sing.jpg" alt="Signature" style="height: 40px; opacity: 0.6;" />
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About & Notice Board Split -->
+<section class="section notice-section bg-pattern">
+    <div class="container" style="flex-wrap: wrap;">
+
+        <!-- About Brief -->
+        <div style="flex: 2; min-width: 300px;">
+            <h2 style="color: var(--primary-color);">About Our Historic Village</h2>
+            <div class="hindi-sub" style="font-size: 1.3rem; color: var(--text-light); margin-bottom: 20px;">
+                हमारे
+                ऐतिहासिक गाँव के बारे में
+            </div>
+
+            <p style="line-height: 1.8;">
+                Saidanpur serves as a beacon of cultural heritage. Nestled amidst nature, our village is home
+                to hardworking farmers, skilled artisans, and bright students. We value our traditions while
+                embracing the future. From lush green farms to digital classrooms, we are growing in every aspect.
+            </p>
+            <p class="hindi-text" style="line-height: 1.8;">
+                सैदनपुर सांस्कृतिक विरासत का प्रतीक है। प्रकृति के बीच स्थित, हमारा गाँव मेहनती किसानों, कुशल
+                कारीगरों और होनहार छात्रों का घर है। हम भविष्य को अपनाते हुए अपनी परंपराओं को महत्व देते हैं।
+                हरे-भरे खेतों से लेकर डिजिटल कक्षाओं तक, हम हर पहलू में आगे बढ़ रहे हैं।
+            </p>
+
+            <div class="card-grid" style="grid-template-columns: 1fr 1fr; margin-top: 30px;">
+                <a asp-action="Community_United">
+                <div class="card feature-card" >
+                    <i class="fas fa-users fa-2x" style="color: var(--accent-color);"></i>
+                    <h4>Community United</h4>
+                    <p class="hindi-text">एकजुट समुदाय</p>
+                </div>
+                </a>
+                <div class="card feature-card">
+                    <i class="fas fa-wifi fa-2x" style="color: var(--accent-color);"></i>
+                    <h4>Digital First</h4>
+                    <p class="hindi-text">डिजिटल प्रथम</p>
+                </div>
+            </div>
+        </div>   
+        
+        <!-- Enhanced Notice Board -->
+        <div class="notice-board">
+            <div class="notice-header">
+                <i class="fas fa-clipboard-list fa-lg"></i>
+                <h3 style="color:azure">Digital Notice Board</h3>
+            </div>
+            <div class="notice-body">
+                <marquee direction="up" scrollamount="2" onmouseover="this.stop();" onmouseout="this.start();"
+                         style="height: 100%;">
+                    @foreach(var row in Model.digital_note)
+                    {
+                        <div class="notice-item">
+                            <span class="notice-date"><i class="far fa-calendar-alt"></i> @row.date</span>
+                            <span class="notice-title">@row.note_heading</span>
+                            <span class="hindi-text">@row.note_details</span>
+                        </div>                     
+                    }
+                </marquee>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Donatio Monay Table -->
+<section class="donation-section">
+    <!-- Header Section -->
+    <div class="donation-header">
+        <h1>Community United Money (@Model.donation_money.Where(x=>x.donate_money == x.donate_money).Count())</h1>
+        
+        <a asp-action="Community_United_Data" class="btn-link">Donate Moaney</a>
+    </div>
+
+    <!-- Table Section -->
+    <div class="donation-table-container">
+        <table class="donation-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Father Name</th>
+                    <th>Donation</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var don in Model.donation_money)
+                {
+                    <tr>
+                        <td>@don.name</td>
+                        <td>@don.fathername</td>
+                        <td>@don.donate_money</td>
+                        <td>@don.date</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</section>
+
+
+<!-- Services Highlights -->
+<section class="section" style="background-color: #f1f8e9;">
+    <div class="container">
+        <div class="section-title">
+                <a asp-action="Information_village">
+                    <h2>Our Smart Village Development Model</h2>
+                    <div class="hindi-sub">हमारा स्मार्ट गांव विकास मॉडल</div>
+            </a>
+        </div>
+        <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                <a asp-action="Smart_Farming">
+            <div class="card feature-card" style="text-align: center;">
+                        <i class="fas fa-tractor fa-3x" style="color: var(--primary-color); margin-bottom: 20px;"></i>
+                <h3>Smart Farming</h3>
+                <div class="hindi-text">स्मार्ट खेती</div>
+                <p>Using technology for better crop yield.</p>
+            </div>
+            </a>
+                <a asp-action="E_Library">
+            <div class="card feature-card" style="text-align: center;">
+                <i class="fas fa-laptop-code fa-3x" style="color: var(--secondary-color); margin-bottom: 20px;"></i>
+                <h3>E-Library</h3>
+                <div class="hindi-text">ई-लाइब्रेरी</div>
+                <p>Digital access to books for students.</p>
+            </div>
+            </a>
+                <a asp-action="Health">
+            <div class="card feature-card" style="text-align: center;">
+                <i class="fas fa-medkit fa-3x" style="color: #e53935; margin-bottom: 20px;"></i>
+                <h3>24x7 Health</h3>
+                <div class="hindi-text">24x7 स्वास्थ्य</div>
+                <p>Emergency ambulance and pharmacy.</p>
+            </div>
+            </a>
+                <a asp-action="Green_Energy">
+            <div class="card feature-card" style="text-align: center;">
+                <i class="fas fa-solar-panel fa-3x" style="color: var(--accent-color); margin-bottom: 20px;"></i>
+                <h3>Green Energy</h3>
+                <div class="hindi-text">हरित ऊर्जा</div>
+                <p>Village powered by Solar Street Lights.</p>
+            </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Statistics Parallax -->
+<section class="section"
+         style="background: fixed linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1533519807584-f25b27341011?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80'); color: white; background-size: cover; padding: 80px 0;">
+    <div class="container">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-around; text-align: center;">
+            <div style="margin: 20px;" class="fade-in-up">
+                <i class="fas fa-users fa-3x" style="margin-bottom: 15px;"></i>
+                <h2 style="color: var(--accent-color); font-size: 3rem; margin: 0;">3,500+</h2>
+                <p style="font-size: 1.2rem;">Total Population (जनसंख्या)</p>
+            </div>
+            <div style="margin: 20px;" class="fade-in-up">
+                <i class="fas fa-home fa-3x" style="margin-bottom: 15px;"></i>
+                <h2 style="color: var(--accent-color); font-size: 3rem; margin: 0;">500+</h2>
+                <p style="font-size: 1.2rem;">Happy Homes (खुशहाल घर)</p>
+            </div>
+            <div style="margin: 20px;" class="fade-in-up">
+                <i class="fas fa-book-reader fa-3x" style="margin-bottom: 15px;"></i>
+                <h2 style="color: var(--accent-color); font-size: 3rem; margin: 0;">85%</h2>
+                <p style="font-size: 1.2rem;">Literacy Rate (साक्षरता)</p>
+            </div>
+            <div style="margin: 20px;" class="fade-in-up">
+                <i class="fas fa-tree fa-3x" style="margin-bottom: 15px;"></i>
+                <h2 style="color: var(--accent-color); font-size: 3rem; margin: 0;">10k+</h2>
+                <p style="font-size: 1.2rem;">Trees Planted (वृक्षारोपण)</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Gallery Preview -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Glimpse of Village Life</h2>
+            <div class="hindi-sub">गाँव के जीवन की झलक</div>
+        </div>
+        <div class="gallery-strip">
+            <img src="~/img/home village1.jpg"
+                 alt="Village">
+            <img src="~/img/home village 2.jpg"
+                 alt="Camping">
+            <img src="~/img/home village 3.jpg"
+                 alt="Nature">
+            <img src="~/IMG/home village 4.jpg"
+                 alt="People">
+        </div>
+        <div style="text-align: center; margin-top: 30px;">
+            <a asp-action="Gallery" class="btn btn-primary"
+               style="background: var(--secondary-color); color: white;">View Full Gallery | पूरी गैलरी देखें</a>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="section" style="background-color: #f1f8e9;">
+    <div class="container">
+        <div class="header-row">
+            <h1>Village Data (@Model.all_people_data.Where(x=>x.name == x.name).Count())</h1>
+            <a asp-action="People_Village_data" class="btn-link">Add Data</a>
+        </div>
+
+        <!-- Tables in a single row -->
+        <div class="tables-row">
+            <!-- Man Data Table -->
+            <div class="table-container">
+                <h3>Man Data (@Model.all_people_data.Where(x=> x.gender == "male" && int.Parse(x.age)>=18).Count())</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Father Name</th>
+                            <th>Age</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Data goes here -->
+                        @foreach(var man in Model.all_people_data)
+                        {
+                            if (man.gender == "male" && int.Parse(man.age) >= 18)
+                            {
+                                <tr>
+                                    <td>@man.name</td>
+                                    <td>@man.fathername</td>
+                                    <td>@man.age</td>
+                                </tr>
+                            }
+                        } 
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Woman Data Table -->
+            <div class="table-container">
+                <h3>Woman Data (@Model.all_people_data.Where(x=>x.gender == "female" && int.Parse(x.age) >=18).Count())</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Father Name</th>
+                            <th>Age</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Data goes here -->
+                        @foreach (var woman in Model.all_people_data)
+                        {
+                            if (woman.gender == "female" && int.Parse(woman.age) >= 18)
+                            {
+                                <tr>
+                                    <td>@woman.name</td>
+                                    <td>@woman.fathername</td>
+                                    <td>@woman.age</td>
+                                </tr>
+                            }
+                        } 
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Child Data Table -->
+            <div class="table-container">
+                <h3>Child Data  (@Model.all_people_data.Where(x => int.Parse(x.age) < 18).Count())</h3>
+                      
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Father Name</th>
+                            <th>Age</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Data goes here -->
+                        @foreach (var child in Model.all_people_data)
+                        {
+                            if (int.Parse(child.age) < 18)
+                            {
+                                <tr>
+                                    <td>@child.name</td>
+                                    <td>@child.fathername</td>
+                                    <td>@child.age</td>
+                                </tr>
+                            }
+                        } 
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section> 
+
+@*  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="//cdn.datatables.net/2.3.6/js/dataTables.min.js"></script>
+<link rel="stylesheet" href="//cdn.datatables.net/2.3.6/css/dataTables.dataTables.min.css"   />
+
+<script>
+    $(document).ready(function(){
+        let table = new DataTable('#myTable1');
+    });
+</script>  *@

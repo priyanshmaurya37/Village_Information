@@ -1,0 +1,167 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Village_Information_System
+build_property.RootNamespace = Village_Information_System
+build_property.ProjectDir = D:\Digi Coders\MVC\Village_Information_System\Village_Information_System\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\Digi Coders\MVC\Village_Information_System\Village_Information_System
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Admin_Login/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5fTG9naW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/DeskBoard/Complaints.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVza0JvYXJkXENvbXBsYWludHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/DeskBoard/Contact_Board.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVza0JvYXJkXENvbnRhY3RfQm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/DeskBoard/Dig_Add_Data.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVza0JvYXJkXERpZ19BZGRfRGF0YS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/DeskBoard/Dig_No_Board.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVza0JvYXJkXERpZ19Ob19Cb2FyZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/DeskBoard/Donation_Data.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVza0JvYXJkXERvbmF0aW9uX0RhdGEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/DeskBoard/Gallery_Manager.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVza0JvYXJkXEdhbGxlcnlfTWFuYWdlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/DeskBoard/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVza0JvYXJkXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/DeskBoard/Notices.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVza0JvYXJkXE5vdGljZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/DeskBoard/Schemes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVza0JvYXJkXFNjaGVtZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/DeskBoard/Villagers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVza0JvYXJkXFZpbGxhZ2Vycy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/DeskBoard/Village_Servier_Data.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVza0JvYXJkXFZpbGxhZ2VfU2Vydmllcl9EYXRhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/About.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBYm91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/Agriculture.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBZ3JpY3VsdHVyZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/Community_United.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb21tdW5pdHlfVW5pdGVkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/Community_United_Data.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb21tdW5pdHlfVW5pdGVkX0RhdGEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/Complaints_Village.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb21wbGFpbnRzX1ZpbGxhZ2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/E_Library.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxFX0xpYnJhcnkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/Facilities.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxGYWNpbGl0aWVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/FAQ.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxGQVEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/Gallery.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxHYWxsZXJ5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/Green_Energy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxHcmVlbl9FbmVyZ3kuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/Health.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxIZWFsdGguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/Information_village.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmZvcm1hdGlvbl92aWxsYWdlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/Panchayat.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQYW5jaGF5YXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/People_Village_data.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQZW9wbGVfVmlsbGFnZV9kYXRhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Home/Smart_Farming.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxTbWFydF9GYXJtaW5nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Shared/_DeskBoard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9EZXNrQm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Shared/_Home.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Ib21lLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Digi Coders/MVC/Village_Information_System/Village_Information_System/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 

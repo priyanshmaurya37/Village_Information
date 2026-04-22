@@ -1,0 +1,109 @@
+﻿@model Village_Information_System.Models.all_people_data
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Village Registration Form</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Body style */
+        body {
+            background: linear-gradient(135deg, #d4edda, #a8e6a3);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Form container */
+        .form-container {
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+            /* Form heading */
+            .form-container h2 {
+                text-align: center;
+                margin-bottom: 25px;
+                color: #155724;
+                font-weight: 700;
+            }
+
+        /* Input focus animation */
+        .form-control:focus {
+            border-color: #28a745;
+            box-shadow: 0 0 8px rgba(40, 167, 69, 0.3);
+            transition: 0.3s;
+        }
+
+        /* Button style */
+        .btn-submit {
+            background-color: #28a745;
+            border: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+            .btn-submit:hover {
+                background-color: #218838;
+                transform: scale(1.05);
+            }
+
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Village Registration Form</h2>
+        <form method="post" asp-action="Add_People_Data_Village">
+            <div class="mb-3">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Enter your full name" asp-for="name" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="gender" class="form-label">Gender</label>
+                <select class="form-select" id="gender" asp-for="gender" required>
+                    <option value="">Select Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="age" class="form-label">Age</label>
+                <input type="number" class="form-control" id="age" placeholder="Enter your age" asp-for="age" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="fatherName" class="form-label">Father's Name</label>
+                <input type="text" class="form-control" id="fatherName" placeholder="Enter your father's name" asp-for="fathername" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="contact" class="form-label">Contact Number</label>
+                <input type="tel" class="form-control" id="contact" placeholder="Enter your contact number" asp-for="contact" required>
+            </div>
+
+            <button type="submit" class="btn btn-submit w-100">Submit</button>
+        </form>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

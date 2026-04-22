@@ -1,0 +1,171 @@
+﻿@model Village_Information_System.Models.Smart_Village_Servies
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    // Layout = "_Home";
+    Layout = null;
+}
+<link href="~/css/services.css" rel="stylesheet" />
+
+<!-- Service Hero -->
+<section class="service-hero" style="background-image: url('https://images.unsplash.com/photo-1538108149393-fbbd81895907?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');">
+    <div class="service-hero-content animate-fade-in-up">
+        <h1>24x7 Health Services</h1>
+        <div class="hindi-sub">24x7 स्वास्थ्य सेवाएं - स्वास्थ्य ही असली धन है</div>
+        <p>Comprehensive healthcare right at your doorstep. We provide emergency response, primary care, telemedicine, and free medicines for all residents.</p>
+    </div>
+</section>
+
+<!-- Main Content Section -->
+<section class="service-section">
+    <div class="container">
+            
+        <div class="split-layout">
+            <!-- Left: Extensive Content -->
+            <div class="main-content long-content animate-slide-in-left">
+                <h2>Modern Healthcare For Rural Communities</h2>
+                <p>Access to quality healthcare shouldn't depend on your pin code. Our newly upgraded Primary Health Center (PHC) is equipped with state-of-the-art diagnostic tools, a maternity ward, and a 24-hour trauma care unit. No villager should have to travel hours to the city for basic medical necessities.</p>
+                    
+                <p class="hindi-text" style="color: #666; font-size: 1.1rem; margin-bottom: 20px;">गुणवत्तापूर्ण स्वास्थ्य सेवा तक पहुंच आपके पिन कोड पर निर्भर नहीं होनी चाहिए। हमारी पंचायत ने स्वास्थ्य केंद्र (PHC) को आधुनिक सुविधाओं से लैस किया है।</p>
+
+                <div class="content-image-wrapper">
+                    <img src="~/IMG/Health Services.jpg" alt="Hospital emergency services">
+                </div>
+
+                <h3>Telemedicine: Doctors on Call</h3>
+                <p>Through our digital village portal, we have established a robust telemedicine network connecting our rural clinic to specialized doctors in metropolitan hospitals. Whether you need a cardiologist's opinion or a pediatric consultation, high-definition video conferencing bridges the gap instantly.</p>
+
+                <h3>Maternal and Child Health</h3>
+                <p>Ensuring the health of mothers and infants is our top priority. We provide nutritional kits to pregnant women, regular sonar checks, safe institutional deliveries, and a strict vaccination schedule for children up to 5 years, tracking every milestone via digital health cards (ABHA IDs).</p>
+
+                <div class="feature-grid">
+                    <div class="feature-card-detailed">
+                        <i class="fas fa-ambulance"></i>
+                        <h3>Advanced Life Support Ambulance</h3>
+                        <p>A fully equipped ALS ambulance on standby 24/7 with a trained paramedic crew.</p>
+                    </div>
+                    <div class="feature-card-detailed">
+                        <i class="fas fa-pills"></i>
+                        <h3>Jan Aushadhi Kendra</h3>
+                        <p>Generic medicines available at up to 90% discount right within the village premises.</p>
+                    </div>
+                </div>
+
+                <h3>Preventive Healthcare & Sanitation</h3>
+                <p>Treatment is good, but prevention is better. We organize monthly camps focusing on eye care, dental hygiene, diabetes monitoring, and vector-borne diseases prevention. Coupled with our total sanitation drive, we have reduced water-borne illnesses by 85% in the last two years.</p>
+                <p class="hindi-text" style="color: #666; font-size: 1.1rem; margin-bottom: 20px;">इलाज अच्छा है, लेकिन रोकथाम बेहतर है। हमारी पंचायत जल-जनित बीमारियों को रोकने के लिए निरंतर काम कर रही है।</p>
+
+            </div>
+
+            <!-- Right: Digital Board & Form -->
+            <div class="side-widget animate-slide-in-right">
+                    
+                <!-- Digital Notice Board -->
+                <div class="service-notice">
+                    <div class="service-notice-header">
+                        <i class="fas fa-heartbeat"></i>
+                        <h3>Health Updates Board</h3>
+                    </div>
+                    <div class="service-notice-body">
+                        <marquee direction="up" scrollamount="2" onmouseover="this.stop();" onmouseout="this.start();" style="height: 100%;">
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">Tomorrow, 9 AM to 2 PM</span>
+                                <strong>Camp Alert:</strong> Free Eye Checkup Camp by Rotary Club at Main Hall.
+                            </div>
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">Wednesday</span>
+                                <strong>Polio Drive:</strong> "Do Boond Zindagi Ki" - Drop administration for kids under 5.
+                            </div>
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">Notice</span>
+                                <strong>Telemedicine:</strong> The visiting Cardiologist will be available online on Saturday 4 PM.
+                            </div>
+                            <div class="service-notice-item">
+                                <span class="service-notice-date">Emergency Alert</span>
+                                <strong>Blood Donation:</strong> O+ve blood required urgently at Civil Gov Hospital. Contact Panchayat.
+                            </div>
+                        </marquee>
+                    </div>
+                </div>
+
+                <!-- Registration Form -->
+                <div class="service-form-wrapper" style="margin-top: 30px;">
+                    <h3 style="margin-bottom: 20px;">Book Appointment / Request</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 20px; color: #666;">Schedule a checkup or request telemedicine consultation.</p>
+                    <form class="service-form" method="post" asp-action="Health">
+                        <input type="text" value="Health" asp-for="all_Servies" hidden />
+                        <div class="form-group">
+                            <label>Patient Name (मरीज का नाम)</label>
+                            <input type="text" placeholder="Enter patient name" asp-for="Name_Public" required>
+                        </div>
+                        <div class="form-group">
+                            <label>ABHA ID / Contact (संपर्क)</label>
+                            <input type="text" placeholder="Health ID or Mobile Number" asp-for="Mobile_Public" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Service Required (सेवा)</label>
+                            <select required asp-for="Public_Servies">
+                                <option value="" disabled selected>Select service</option>
+                                <option value="opd">General Checkup (OPD)</option>
+                                <option value="tele">Telemedicine Consultation</option>
+                                <option value="ambulance">Request Non-Emergency Ambulance</option>
+                                <option value="camp">Register for Medical Camp</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Symptoms / Remarks (लक्षण)</label>
+                            <textarea rows="3" placeholder="Briefly describe the health issue..." asp-for="Public_msg"></textarea>
+                        </div>
+                        <button type="submit" class="service-btn">Submit Request</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Stats Banner -->
+<div class="info-stats-banner">
+    <div class="info-stat-item">
+        <i class="fas fa-user-md"></i>
+        <h3>10+</h3>
+        <p>Visiting Specialists</p>
+    </div>
+    <div class="info-stat-item">
+        <i class="fas fa-ambulance"></i>
+        <h3>~5 Mins</h3>
+        <p>Ambulance Response</p>
+    </div>
+    <div class="info-stat-item">
+        <i class="fas fa-shield-virus"></i>
+        <h3>100%</h3>
+        <p>Basic Vaccination</p>
+    </div>
+</div>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+        @if (TempData["alert"] != null)
+        {
+            <script>
+                var alertType = '@TempData["alert"]';
+
+                if (alertType === "exists") {
+                Swal.fire({
+                icon: 'warning',
+                title: 'Already Exists',
+                text: 'Ye mobile number pehle se registered hai'
+                });
+                }
+
+                if (alertType === "success") {
+                Swal.fire({
+                icon: 'success',
+                title: 'Saved',
+                text: 'Data successfully save ho gaya'
+                });
+                }
+            </script>
+        }

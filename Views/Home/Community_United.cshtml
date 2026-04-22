@@ -1,0 +1,389 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community United - Village Harmony</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&family=Noto+Sans+Devanagari:wght@400;700&display=swap"
+          rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+
+        
+        /* Global Variables (Colors) */
+        :root {
+            --primary-green: #61c366;
+            --light-green: #e8f5e9;
+            --accent-green: #98cc6d;
+            --white: #ffffff;
+            --text-dark: #333333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light-green);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: var(--primary-green);
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        .hindi-text {
+            color: #000000;
+            font-size: 0.9em;
+            margin-top: -10px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Button Style */
+        .btn {
+            background-color: var(--primary-green);
+            color: var(--white);
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 1rem;
+            display: inline-block;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            text-align: center;
+        }
+
+            .btn:hover {
+                background-color: var(--accent-green);
+            }
+
+            .btn span {
+                display: block;
+                font-size: 0.8em;
+                font-weight: normal;
+                opacity: 0.9;
+            }
+
+        /* === SECTIONS === */
+
+        /* Hero Section (Top Banner) */
+        .hero {
+            background-color: var(--primary-green);
+            /* Fallback color */
+            background-image: linear-gradient(rgba(0, 50, 0, 0.7), rgba(0, 50, 0, 0.7)), url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+            .hero h1 {
+                color: var(--white);
+                font-size: 3rem;
+            }
+
+            .hero .hindi-text {
+                color: #a5d6a7;
+                font-size: 1.5rem;
+                margin-top: 5px;
+            }
+
+        /* About Section */
+        .about {
+            background-color: var(--white);
+            padding: 60px 0;
+        }
+
+        .about-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-img {
+            flex: 1;
+            min-width: 300px;
+        }
+
+            .about-img img {
+                width: 100%;
+                border-radius: 10px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+                /* Soft shadow */
+            }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+            .section-title h2 {
+                font-size: 2.5rem;
+                border-bottom: 3px solid var(--accent-green);
+                display: inline-block;
+                padding-bottom: 10px;
+            }
+
+        /* Activities Section */
+        .activities {
+            background-color: var(--light-green);
+            /* Light background */
+            padding: 60px 0;
+        }
+
+        .activity-list-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .activity-item {
+            background: var(--white);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid var(--primary-green);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+            .activity-item:hover {
+                transform: translateY(-5px);
+                transition: transform 0.3s;
+            }
+
+        .icon-box {
+            color: var(--primary-green);
+            font-size: 1.5rem;
+            margin-top: 5px;
+        }
+
+        .activity-content p {
+            margin: 0;
+            font-weight: 600;
+        }
+
+        .activity-content .hindi-text {
+            font-weight: 400;
+            margin-top: 5px;
+            margin-bottom: 0;
+        }
+
+        /* Volunteer Section */
+        .volunteer {
+            background-color: var(--primary-green);
+            color: var(--white);
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+            .volunteer h2 {
+                color: var(--white);
+            }
+
+            .volunteer .hindi-text {
+                color: #a5d6a7;
+            }
+
+            .volunteer .btn {
+                background-color: var(--white);
+                color: var(--primary-green);
+                margin-top: 20px;
+                font-weight: bold;
+            }
+
+                .volunteer .btn:hover {
+                    background-color: #f1f8e9;
+                }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Together We Build Our Village</h1>
+            <div class="hindi-text">आओ मिलकर अपना गाँव बनाएं</div>
+
+            <p>
+                Embracing our diversity, strengthening our bonds, and working hand in hand for a brighter, more
+                prosperous future for every villager.
+            </p>
+            <p class="hindi-text">
+                अपनी विविधता को अपनाते हुए, अपने बंधनों को मजबूत करते हुए, और हर ग्रामवासी के उज्ज्वल
+                और समृद्ध भविष्य के लिए हाथ से हाथ मिलाकर काम करना।
+            </p>
+
+            <a asp-action="Community_United_Data" class="btn">
+                Join Our Community
+                <span>हमारे समुदाय से जुड़ें</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Community United</h2>
+                <div class="hindi-text">कम्युनिटी यूनाइटेड</div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        Community United represents the spirit of unity, cooperation, and collective development in our
+                        village. It is a platform where villagers come together to support each other, solve common
+                        problems, and work towards the growth and progress of the community.
+                    </p>
+                    <p class="hindi-text">
+                        कम्युनिटी यूनाइटेड हमारे गाँव में एकता, सहयोग और सामूहिक विकास की भावना का
+                        प्रतीक है। यह एक ऐसा मंच है जहाँ ग्रामीण एक-दूसरे का समर्थन करने, सामान्य समस्याओं को सुलझाने और
+                        समुदाय की वृद्धि और प्रगति के लिए साथ आते हैं।
+                    </p>
+                    <br>
+                    <p>
+                        Through unity and teamwork, we aim to create a better, cleaner, healthier, and more educated
+                        village for everyone.
+                    </p>
+                    <p class="hindi-text">
+                        एकता और टीम वर्क के माध्यम से, हम सभी के लिए एक बेहतर, स्वच्छ, स्वस्थ और अधिक
+                        शिक्षित गाँव बनाने का लक्ष्य रखते हैं।
+                    </p>
+                </div>
+                <div class="about-img">
+                    <img src="~/img/donatio monay.jpg" alt="Villagers smiling together" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities List Section -->
+    <section id="activities" class="activities">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Main Activities</h2>
+                <div class="hindi-text">हमारी मुख्य गतिविधियाँ</div>
+            </div>
+            <div class="activity-list-grid">
+                <!-- Activity Items -->
+                <div class="activity-item">
+                    <div class="icon-box"><i class="fas fa-handshake"></i></div>
+                    <div class="activity-content">
+                        <p>Promoting social unity and collective decision-making</p>
+                        <p class="hindi-text">सामाजिक एकता और सामूहिक निर्णय लेने को बढ़ावा देना</p>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="icon-box"><i class="fas fa-school"></i></div>
+                    <div class="activity-content">
+                        <p>Supporting education programs, schools, and awareness campaigns</p>
+                        <p class="hindi-text">शिक्षा कार्यक्रमों, स्कूलों और जागरूकता अभियानों का समर्थन करना</p>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="icon-box"><i class="fas fa-heartbeat"></i></div>
+                    <div class="activity-content">
+                        <p>Organizing health camps and vaccination drives</p>
+                        <p class="hindi-text">स्वास्थ्य शिविर और टीकाकरण अभियान आयोजित करना</p>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="icon-box"><i class="fas fa-broom"></i></div>
+                    <div class="activity-content">
+                        <p>Conducting cleanliness and plantation drives</p>
+                        <p class="hindi-text">स्वच्छता और वृक्षारोपण अभियान चलाना</p>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="icon-box"><i class="fas fa-water"></i></div>
+                    <div class="activity-content">
+                        <p>Solving water and electricity-related issues</p>
+                        <p class="hindi-text">पानी और बिजली से संबंधित समस्याओं का समाधान करना</p>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="icon-box"><i class="fas fa-music"></i></div>
+                    <div class="activity-content">
+                        <p>Celebrating cultural programs and festivals together</p>
+                        <p class="hindi-text">सांस्कृतिक कार्यक्रमों और त्योहारों को एक साथ मनाना</p>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="icon-box"><i class="fas fa-tractor"></i></div>
+                    <div class="activity-content">
+                        <p>Organizing farmer meetings and self-help groups (SHGs)</p>
+                        <p class="hindi-text">किसान बैठकों और स्वयं सहायता समूहों (SHGs) का आयोजन करना</p>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="icon-box"><i class="fas fa-road"></i></div>
+                    <div class="activity-content">
+                        <p>Supporting village development projects like roads, drainage, and services</p>
+                        <p class="hindi-text">
+                            सड़क, जल निकासी और आंगनवाड़ी सेवाओं जैसी ग्राम विकास परियोजनाओं का समर्थन
+                            करना
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer Section -->
+    <section id="volunteer" class="volunteer">
+        <div class="container">
+            <h2>Together for a Brighter Future</h2>
+            <div class="hindi-text">उज्ज्वल भविष्य के लिए, एक साथ</div>
+
+            <p>We believe in building a strong and united community.</p>
+            <p class="hindi-text">हम एक मजबूत और संयुक्त समुदाय बनाने में विश्वास करते हैं।</p>
+
+            <a class="btn" asp-action="Community_United_Data">
+                Join Our Mission
+                <span>हमारे मिशन से जुड़ें</span>
+            </a>
+        </div>
+    </section>
+
+</body>
+
+</html>

@@ -1,0 +1,102 @@
+﻿@model Village_Information_System.Models.Complaints_note
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Complaints Village Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(to right, #d4fc79, #96e6a1);
+            font-family: Arial, sans-serif;
+        }
+
+        .form-container {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .form-title {
+            color: #198754;
+            font-weight: bold;
+        }
+
+        .btn-green {
+            background-color: #198754;
+            color: white;
+            border: none;
+        }
+
+            .btn-green:hover {
+                background-color: #157347;
+            }
+
+        .form-control:focus {
+            border-color: #198754;
+            box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.25);
+        }
+
+        .form-label {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container mt-5 mb-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="form-container">
+                    <h2 class="text-center mb-4 form-title">Complaints Village Form</h2>
+
+                    <form method="post" asp-action="complaint_details_fill">
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control" placeholder="Enter your name" required asp-for="name">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Mobile Number</label>
+                                <input type="tel" class="form-control" placeholder="Enter mobile number" required asp-for="mobile">
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Village Name</label>
+                            <input type="text" class="form-control" placeholder="Enter village name" required asp-for="vill_name">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Complaint Category</label>
+                            <input type="text" class="form-control" placeholder="Type complaint category (e.g. Water, Road, Electricity)" required asp-for="complaint_category">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Complaint Details</label>
+                            <textarea class="form-control" rows="4" placeholder="Write your complaint here..." required asp-for="complaint_details"></textarea>
+                        </div>
+
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-green px-5">Submit Complaint</button>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

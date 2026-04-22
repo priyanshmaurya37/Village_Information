@@ -1,0 +1,126 @@
+﻿@model Village_Information_System.Models.digital_note
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_DeskBoard";
+}
+
+<style>
+    /* Form container */
+    form {
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(25, 135, 84, 0.12);
+    }
+
+    /* Labels */
+    .form-label {
+        font-size: 0.95rem;
+        color: #14532d; /* dark green */
+        margin-bottom: 6px;
+    }
+
+    /* Inputs & Textarea */
+    .form-control {
+        border-radius: 8px;
+        border: 1px solid #a7d7c5;
+        padding: 10px 12px;
+        font-size: 0.95rem;
+        transition: all 0.3s ease;
+    }
+
+        /* Focus effect */
+        .form-control:focus {
+            border-color: #198754; /* bootstrap green */
+            box-shadow: 0 0 0 0.15rem rgba(25, 135, 84, 0.25);
+        }
+
+    /* Textarea resize */
+    textarea.form-control {
+        resize: vertical;
+    }
+
+    /* Buttons */
+    .modal-footer .btn {
+        border-radius: 8px;
+        padding: 8px 18px;
+        font-size: 0.9rem;
+        transition: all 0.3s ease;
+    }
+
+    /* Green primary button */
+    .btn-primary {
+        background-color: #198754;
+        border-color: #198754;
+    }
+
+        .btn-primary:hover {
+            background-color: #157347;
+            border-color: #146c43;
+            transform: translateY(-1px);
+        }
+
+    /* Close button hover */
+    .btn-outline-secondary:hover {
+        background-color: #e9f7ef;
+        color: #14532d;
+    }
+
+    /* Spacing */
+    .mb-3 {
+        margin-bottom: 1.2rem !important;
+    }
+
+
+
+</style>
+
+<form method="post" asp-action="digital_board_notes" class="p-3">
+
+    <!-- Date -->
+    <div class="mb-3">
+        <label for="date_fill" class="form-label fw-semibold">
+            📅 Date
+        </label>
+        <input type="date"
+               class="form-control"
+               asp-for="date"
+               required>
+    </div>
+
+    <!-- Heading -->
+    <div class="mb-3">
+        <label for="heading" class="form-label fw-semibold">
+            📝 Notes Heading
+        </label>
+        <textarea id="heading"
+                  class="form-control"
+                  rows="2"
+                  placeholder="Enter notes heading..."
+                  asp-for="note_heading"
+                  required></textarea>
+    </div>
+
+    <!-- Details -->
+    <div class="mb-3">
+        <label for="details" class="form-label fw-semibold">
+            📄 Notes Details
+        </label>
+        <textarea id="details"
+                  class="form-control"
+                  rows="5"
+                  placeholder="Enter complete notes details..."
+                  asp-for="note_details"
+                  required></textarea>
+    </div>
+
+    <!-- Buttons -->
+    <div class="d-flex justify-content-end gap-2 mt-4">       
+        <button type="submit"
+                class="btn btn-primary px-4">
+            💾 Update Notes
+        </button>
+    </div>
+
+</form>

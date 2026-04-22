@@ -1,0 +1,135 @@
+﻿@model IEnumerable<Village_Information_System.Models.digital_note>
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_DeskBoard";
+}
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+    /* Container */
+    .digital-board-container {
+        background: #ffffff;
+        padding: 20px;
+        border-radius: 14px;
+        box-shadow: 0 12px 30px rgba(25, 135, 84, 0.15);
+        font-family: "Segoe UI", sans-serif;
+    }
+
+    /* Header */
+    .board-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 16px;
+    }
+
+        .board-header h3 {
+            margin: 0;
+            color: #14532d;
+            font-weight: 600;
+        }
+
+    /* Add Button */
+    .btn-add {
+        background: #198754;
+        color: #ffffff;
+        padding: 8px 14px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 0.9rem;
+        transition: all 0.3s ease;
+    }
+
+        .btn-add:hover {
+            background: #157347;
+            transform: translateY(-1px);
+        }
+
+    /* Table */
+    .digital-board-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.9rem;
+    }
+
+        /* Table Head */
+        .digital-board-table thead {
+            background: #198754;
+            color: #ffffff;
+        }
+
+        .digital-board-table th {
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        /* Table Body */
+        .digital-board-table td {
+            padding: 12px;
+            border-bottom: 1px solid #e6f4ea;
+            color: #1f2937;
+            vertical-align: top;
+        }
+
+        /* Row hover */
+        .digital-board-table tbody tr:hover {
+            background: #e9f7ef;
+        }
+
+        /* Notes column wrap */
+        .digital-board-table td:last-child {
+            max-width: 420px;
+            word-wrap: break-word;
+            line-height: 1.4;
+        }
+
+
+/* </style> 
+<div class="digital-board-container">
+
+    <!-- Header -->
+    <div class="board-header">
+        <h3>📊 Digital Board – Daily Updates</h3>
+        <a asp-action="Dig_Add_Data" class="btn-add">
+            ➕ Add Digital Data
+        </a>
+    </div>
+
+    <!-- Table -->
+     <div class="table-responsive">
+        <table class="digital-board-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Date</th>
+                    <th>Heading</th>
+                    <th>Notes</th>
+                    <th>Delete</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.id</td>
+                        <td>@item.date</td>
+                        <td>@item.note_heading</td>
+                        <td>@item.note_details</td>
+                        <td>
+                            <a class="btn btn-success" asp-action="delete_Notesdata" asp-route-id="@item.id">Delete</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+</div>
+<!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+

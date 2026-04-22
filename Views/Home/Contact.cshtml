@@ -1,0 +1,160 @@
+﻿@model Village_Information_System.Models.massage_contact
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_Home";
+}
+<link href="
+https://cdn.jsdelivr.net/npm/sweetalert2@11.26.18/dist/sweetalert2.min.css
+" rel="stylesheet">
+<style>
+    .contact-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .contact-info,
+    .contact-form {
+        flex: 1;
+        min-width: 300px;
+    }
+
+    .info-box {
+        background: #fff;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        display: flex;
+        align-items: center;
+    }
+
+        .info-box i {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-right: 20px;
+            width: 40px;
+            text-align: center;
+        }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-family: inherit;
+        }
+
+        .form-group textarea {
+            height: 150px;
+            resize: vertical;
+        }
+</style>
+
+    <div class="page-header">
+        <h1>Contact Us</h1>
+        <div class="hindi-sub" style="color: #e3f2fd; font-size: 1.2rem;">संपर्क करें</div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="contact-container">
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <div class="hindi-text" style="margin-bottom: 30px;">संपर्क में रहो</div>
+
+                    <div class="info-box">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address (पता)</h4>
+                            <p>Village Name: Saidanpur, 
+                            Tehsil / तहसील: Sadar,
+                            District / जिला: Jaunpur, 
+                            State / राज्य: Uttar Pradesh, 
+                            Pin / पिन कोड: 222002</p>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone (फ़ोन)</h4>
+                            <p>+91 8299670357 (Panchayat Office)</p>
+                            <p>102 (Police), 108 (Ambulance)</p>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email (ईमेल)</h4>
+                            <p>mauryapriyansh326@gmail.com</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <div class="card">
+
+                        <h3>Send a Message</h3>
+                        <div class="hindi-text" style="margin-bottom: 20px;">एक संदेश भेजें</div>
+
+                        <form method="post" asp-action="Cont_Message">
+                            <div class="form-group">
+                                <label>Name (नाम)</label>
+                                <input type="text" placeholder="Enter your name" required asp-for="name">
+                            </div>
+                            <div class="form-group">
+                                <label>Mobile Number (मोबाइल नंबर)</label>
+                                <input type="tel" placeholder="Enter mobile number" required asp-for="mobile">
+                            </div>
+                            <div class="form-group">
+                                <label>Email (ईमेल)</label>
+                                <input type="email" placeholder="Enter email address" asp-for="email">
+                            </div>
+                            <div class="form-group">
+                                <label>Message (संदेश)</label>
+                                <textarea placeholder="Write your message here..." required asp-for="massage"></textarea>
+                            </div>
+                            <button type="submit" class="btn">Submit Message | संदेश भेजें</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+            @if (TempData["alert_msg"] != null)
+            {
+                <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+                <script>
+                    var msg = '@Html.Raw(TempData["alert_msg"])';
+                    var type = '@TempData["alert_type"]';
+
+                    Swal.fire({
+                    title: "Message",
+                    html: msg,
+                    icon: type
+                    });
+                </script>
+            }
+
+
+

@@ -1,0 +1,91 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_Home";
+}
+<div class="page-header">
+    <h1>Agriculture & Economy</h1>
+    <div class="hindi-sub" style="color: #e3f2fd; font-size: 1.2rem;">कृषि और अर्थव्यवस्था</div>
+</div>
+
+<section class="section">
+    <div class="container">
+
+        <div class="card" style="margin-bottom: 40px;">
+            <h2>Agriculture Overview</h2>
+            <div class="hindi-text">कृषि अवलोकन</div>
+            <p>
+                Agriculture is the backbone of Saidanpur's economy. More than 70% of households are directly
+                dependent on farming. The fertile soil and adequate irrigation facilities make it ideal for growing
+                a variety of crops throughout the year. Farmers here are progressively adopting modern technology
+                alongside traditional organic methods.
+            </p>
+            <p class="hindi-text">
+                कृषि सैदनपुर की अर्थव्यवस्था की रीढ़ है। 70% से अधिक परिवार सीधे खेती पर
+                निर्भर हैं। उपजाऊ मिट्टी और पर्याप्त सिंचाई सुविधाएं इसे पूरे वर्ष विभिन्न फसलों को उगाने के लिए
+                आदर्श बनाती हैं। यहां के किसान धीरे-धीरे पारंपरिक जैविक विधियों के साथ-साथ आधुनिक तकनीक को अपना रहे
+                हैं।
+            </p>
+        </div>
+
+        <!-- Crops -->
+        <div class="section-title">
+            <h2>Major Crops</h2>
+            <div class="hindi-sub">प्रमुख फसलें</div>
+        </div>
+        <div class="card-grid">
+            <div class="card">
+                <img src="~/IMG/Wheat.jpg"
+                     alt="Wheat"
+                     style="border-radius:5px; margin-bottom:15px; height: 180px; width:100%; object-fit: cover;">
+                <h3>Wheat (Gehu)</h3>
+                <div class="hindi-text">गेहूँ</div>
+                <p>Rabi Crop | Grown in Winter</p>
+            </div>
+            <div class="card">
+                <img src="~/IMG/Rice.jpg"
+                     alt="Rice"
+                     style="border-radius:5px; margin-bottom:15px; height: 180px; width:100%; object-fit: cover;">
+                <h3>Rice (Dhaan)</h3>
+                <div class="hindi-text">चावल (धान)</div>
+                <p>Kharif Crop | Grown in Monsoon</p>
+            </div>
+            <div class="card">
+                <img src="~/IMG/vagetables.jpg"
+                     alt="Vegetables"
+                     style="border-radius:5px; margin-bottom:15px; height: 180px; width:100%; object-fit: cover;">
+                <h3>Vegetables</h3>
+                <div class="hindi-text">सब्जियां</div>
+                <p>Potatoes, Tomatoes, Onions</p>
+            </div>
+        </div>
+
+        <!-- Dairy -->
+        <div class="card" style="margin-top: 40px; background-color: #f1f8e9;">
+            <div style="display:flex; flex-wrap:wrap; gap:20px; align-items:center;">
+                <div style="flex:1;">
+                    <h2>Dairy & Animal Husbandry</h2>
+                    <div class="hindi-text">डेयरी और पशुपालन</div>
+                    <p>
+                        Apart from farming, dairy is a significant source of income. Households rear buffaloes and
+                        cows (Gir, Jersey) for milk production. The village has a dedicated Milk Cooperative Society
+                        where milk is collected daily and sent to the district dairy plant, ensuring fair prices for
+                        farmers.
+                    </p>
+                    <p class="hindi-text">
+                        खेती के अलावा, डेयरी आय का एक महत्वपूर्ण स्रोत है। परिवार दुग्ध उत्पादन के
+                        लिए भैंसों और गायों (गिर, जर्सी) को पालते हैं। गाँव में एक समर्पित दुग्ध सहकारी समिति है
+                        जहाँ प्रतिदिन दूध एकत्र किया जाता है और जिला डेयरी संयंत्र में भेजा जाता है, जिससे किसानों
+                        को उचित मूल्य सुनिश्चित होता है।
+                    </p>
+                </div>
+                <div style="flex:1; text-align:center;">
+                    @* <i class="fas fa-cow fa-5x" style="color:var(--primary-color);"></i> *@
+                    <img src="~/IMG/Animal cow.jpg" alt="Animal Pic" />
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
